@@ -1,3 +1,33 @@
+#Heloisa Lorencini Tanaka
+#Thiago Pereira Arine
+
+"""
+O código é considerado bom porque: 
+
+Nomes claros de variáveis: moves, score_player, score_computer, player_move, computer_move, etc
+Funções bem organizadas: nomes intuitivos
+Código reutilizável: bem modularizado
+Legibilidade: segue sequência lógica e possui comentários explicativos 
+Separação de responsabilidades: multiplas funções com objetivos diferentes: verificação de empates, quem venceu, validação da jogada e resultado final da partida.
+
+
+
+O que foi melhorado?
+    1. Nome das variáveis:
+        sP = score_player
+        sC = score_computer
+        jogadas = moves
+        jogada = computer_move
+        jogadaP = player_move
+    2. Criação de funções = separação de responsabilidades:
+        is_draw: verifica se deu empate
+        player_winner: verifica se o player venceu
+        valid_move: verifica se a entrada do usuário é válida
+        total_score: exibe o resultado final da partida
+    3. Lógica de empate final ( antes o player recebia mensagem de derrota caso o jogo empatasse)
+
+"""
+
 import random
 
 moves = {"pedra": "tesoura", 
@@ -42,9 +72,6 @@ def total_score():
         print('Poxa, você perdeu')
     else:
         print("EMPATE")
-    
-
-
 
 for i in range (5):
     computer_move = random.choice(list(moves.keys()))
@@ -59,3 +86,6 @@ for i in range (5):
         print("Jogada Inválida")
 
 total_score()
+
+
+
